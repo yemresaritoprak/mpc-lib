@@ -98,7 +98,7 @@ protected:
 
     static void generate_aad_for_signature(const std::string& key_id, uint64_t server_id, uint64_t client_id, const std::string& tx_id, commitments_sha256_t& aad);
     void compute_partial_R(elliptic_curve256_algebra_ctx_t* algebra, const byte_vector_t& message, const commitments_sha256_t& sid, uint64_t id, const elliptic_curve256_point_t& D, const elliptic_curve256_point_t& E, const share_base& base, elliptic_curve256_point_t& partial_share, elliptic_curve256_scalar_t& partial_hash);
-    void calc_hram(const elliptic_curve256_algebra_ctx_t* ctx, elliptic_curve256_scalar_t& hram, const elliptic_curve256_point_t& R, const elliptic_curve256_point_t& public_key, const uint8_t* message, uint32_t message_size, uint8_t use_keccak, const byte_vector_t& prefix = byte_vector_t(), const byte_vector_t& suffix = byte_vector_t());
+    void calc_hram(const elliptic_curve256_algebra_ctx_t* ctx, elliptic_curve256_scalar_t& hram, const elliptic_curve256_point_t& R, const elliptic_curve256_point_t& public_key, const uint8_t* message, size_t message_size, uint8_t use_keccak, const byte_vector_t& prefix = byte_vector_t(), const byte_vector_t& suffix = byte_vector_t());
     bool negate_point_if_needed(const elliptic_curve256_algebra_ctx_t* ctx, elliptic_curve256_point_t& R);
 
     void validate_current_tenant_id(const std::string& tenant_id) const;

@@ -593,7 +593,7 @@ elliptic_curve_algebra_status ed25519_calc_hram(const ed25519_algebra_ctx_t *ctx
                                                 const ed25519_point_t *R,
                                                 const ed25519_point_t *public_key,
                                                 const uint8_t *message,
-                                                uint32_t message_size,
+                                                size_t message_size,
                                                 uint8_t use_keccak)
 {
     if (!ctx || !hram || !R || !public_key || !message || !message_size)
@@ -624,7 +624,7 @@ elliptic_curve_algebra_status ed25519_calc_hram(const ed25519_algebra_ctx_t *ctx
 elliptic_curve_algebra_status ed25519_algebra_sign(const ed25519_algebra_ctx_t *ctx,
                                                    const ed25519_scalar_t *private_key,
                                                    const uint8_t *message,
-                                                   uint32_t message_size,
+                                                   size_t message_size,
                                                    uint8_t use_keccak,
                                                    uint8_t signature[64])
 {
