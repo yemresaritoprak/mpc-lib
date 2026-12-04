@@ -231,7 +231,7 @@ void frost_cosigner::calc_hram(const elliptic_curve256_algebra_ctx_t* ctx,
                                const elliptic_curve256_point_t& R,
                                const elliptic_curve256_point_t& public_key,
                                const uint8_t* message,
-                               uint32_t message_size,
+                               size_t message_size,
                                uint8_t use_keccak,
                                const byte_vector_t& prefix,
                                const byte_vector_t& suffix)
